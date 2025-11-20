@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#\\InvoiceManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B81EA40-C7F2-45E6-848C-3342E4C6BC8C}|InvoiceManagement\\InvoiceManagement.csproj|c:\\c#\\invoicemanagement\\invoicemanagement\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6B81EA40-C7F2-45E6-848C-3342E4C6BC8C}|InvoiceManagement\\InvoiceManagement.csproj|solutionrelative:invoicemanagement\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B81EA40-C7F2-45E6-848C-3342E4C6BC8C}|InvoiceManagement\\InvoiceManagement.csproj|c:\\c#\\invoicemanagement\\invoicemanagement\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B81EA40-C7F2-45E6-848C-3342E4C6BC8C}|InvoiceManagement\\InvoiceManagement.csproj|solutionrelative:invoicemanagement\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B81EA40-C7F2-45E6-848C-3342E4C6BC8C}|InvoiceManagement\\InvoiceManagement.csproj|c:\\c#\\invoicemanagement\\invoicemanagement\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6B81EA40-C7F2-45E6-848C-3342E4C6BC8C}|InvoiceManagement\\InvoiceManagement.csproj|solutionrelative:invoicemanagement\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B81EA40-C7F2-45E6-848C-3342E4C6BC8C}|InvoiceManagement\\InvoiceManagement.csproj|c:\\c#\\invoicemanagement\\invoicemanagement\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B81EA40-C7F2-45E6-848C-3342E4C6BC8C}|InvoiceManagement\\InvoiceManagement.csproj|solutionrelative:invoicemanagement\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginView.xaml.cs",
+              "DocumentMoniker": "C:\\C#\\InvoiceManagement\\InvoiceManagement\\LoginView.xaml.cs",
+              "RelativeDocumentMoniker": "InvoiceManagement\\LoginView.xaml.cs",
+              "ToolTip": "C:\\C#\\InvoiceManagement\\InvoiceManagement\\LoginView.xaml.cs",
+              "RelativeToolTip": "InvoiceManagement\\LoginView.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T18:50:10.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginView.xaml",
+              "DocumentMoniker": "C:\\C#\\InvoiceManagement\\InvoiceManagement\\LoginView.xaml",
+              "RelativeDocumentMoniker": "InvoiceManagement\\LoginView.xaml",
+              "ToolTip": "C:\\C#\\InvoiceManagement\\InvoiceManagement\\LoginView.xaml",
+              "RelativeToolTip": "InvoiceManagement\\LoginView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T18:27:11.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\C#\\InvoiceManagement\\InvoiceManagement\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "InvoiceManagement\\MainWindow.xaml",
+              "ToolTip": "C:\\C#\\InvoiceManagement\\InvoiceManagement\\MainWindow.xaml",
+              "RelativeToolTip": "InvoiceManagement\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T18:25:15.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\C#\\InvoiceManagement\\InvoiceManagement\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "InvoiceManagement\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\C#\\InvoiceManagement\\InvoiceManagement\\MainWindow.xaml.cs",
+              "RelativeToolTip": "InvoiceManagement\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T18:25:01.471Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
