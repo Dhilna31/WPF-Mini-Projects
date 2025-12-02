@@ -1,1 +1,0 @@
-﻿select a.Name from Animal a inner join ZooAnimal za on a.Id=za.Id where za.ZooId=1

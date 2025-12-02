@@ -1,0 +1,14 @@
+C:\C#\Linq1\Linq1\bin\Debug\net8.0\Linq1.exe
+C:\C#\Linq1\Linq1\bin\Debug\net8.0\Linq1.deps.json
+C:\C#\Linq1\Linq1\bin\Debug\net8.0\Linq1.runtimeconfig.json
+C:\C#\Linq1\Linq1\bin\Debug\net8.0\Linq1.dll
+C:\C#\Linq1\Linq1\bin\Debug\net8.0\Linq1.pdb
+C:\C#\Linq1\Linq1\obj\Debug\net8.0\Linq1.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\Linq1\Linq1\obj\Debug\net8.0\Linq1.AssemblyInfoInputs.cache
+C:\C#\Linq1\Linq1\obj\Debug\net8.0\Linq1.AssemblyInfo.cs
+C:\C#\Linq1\Linq1\obj\Debug\net8.0\Linq1.csproj.CoreCompileInputs.cache
+C:\C#\Linq1\Linq1\obj\Debug\net8.0\Linq1.dll
+C:\C#\Linq1\Linq1\obj\Debug\net8.0\refint\Linq1.dll
+C:\C#\Linq1\Linq1\obj\Debug\net8.0\Linq1.pdb
+C:\C#\Linq1\Linq1\obj\Debug\net8.0\Linq1.genruntimeconfig.cache
+C:\C#\Linq1\Linq1\obj\Debug\net8.0\ref\Linq1.dll

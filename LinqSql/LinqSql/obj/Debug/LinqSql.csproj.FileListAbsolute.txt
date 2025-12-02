@@ -1,0 +1,15 @@
+C:\C#\LinqSql\LinqSql\bin\Debug\LinqSql.exe.config
+C:\C#\LinqSql\LinqSql\bin\Debug\LinqSql.exe
+C:\C#\LinqSql\LinqSql\bin\Debug\LinqSql.pdb
+C:\C#\LinqSql\LinqSql\obj\Debug\LinqSql.csproj.AssemblyReference.cache
+C:\C#\LinqSql\LinqSql\obj\Debug\MainWindow.g.cs
+C:\C#\LinqSql\LinqSql\obj\Debug\App.g.cs
+C:\C#\LinqSql\LinqSql\obj\Debug\LinqSql_MarkupCompile.cache
+C:\C#\LinqSql\LinqSql\obj\Debug\LinqSql_MarkupCompile.lref
+C:\C#\LinqSql\LinqSql\obj\Debug\MainWindow.baml
+C:\C#\LinqSql\LinqSql\obj\Debug\LinqSql.g.resources
+C:\C#\LinqSql\LinqSql\obj\Debug\LinqSql.Properties.Resources.resources
+C:\C#\LinqSql\LinqSql\obj\Debug\LinqSql.csproj.GenerateResource.cache
+C:\C#\LinqSql\LinqSql\obj\Debug\LinqSql.csproj.CoreCompileInputs.cache
+C:\C#\LinqSql\LinqSql\obj\Debug\LinqSql.exe
+C:\C#\LinqSql\LinqSql\obj\Debug\LinqSql.pdb

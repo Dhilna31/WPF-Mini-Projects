@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#\\Application2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|c:\\c#\\application2\\application2\\itask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|solutionrelative:application2\\itask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|c:\\c#\\application2\\application2\\emailclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|solutionrelative:application2\\emailclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|c:\\c#\\application2\\application2\\compare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|solutionrelative:application2\\compare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|c:\\c#\\application2\\application2\\box.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|solutionrelative:application2\\box.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|c:\\c#\\application2\\application2\\reportclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|solutionrelative:application2\\reportclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|c:\\c#\\application2\\application2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|solutionrelative:application2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|c:\\c#\\application2\\application2\\taskprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|solutionrelative:application2\\taskprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|c:\\c#\\application2\\application2\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|solutionrelative:application2\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|c:\\c#\\application2\\application2\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D34FAA1-C807-4E21-969A-6E03D310AE90}|Application2\\Application2.csproj|solutionrelative:application2\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Compare.cs",
+              "DocumentMoniker": "C:\\C#\\Application2\\Application2\\Compare.cs",
+              "RelativeDocumentMoniker": "Application2\\Compare.cs",
+              "ToolTip": "C:\\C#\\Application2\\Application2\\Compare.cs",
+              "RelativeToolTip": "Application2\\Compare.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T15:18:53.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailClass.cs",
+              "DocumentMoniker": "C:\\C#\\Application2\\Application2\\EmailClass.cs",
+              "RelativeDocumentMoniker": "Application2\\EmailClass.cs",
+              "ToolTip": "C:\\C#\\Application2\\Application2\\EmailClass.cs",
+              "RelativeToolTip": "Application2\\EmailClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:58:18.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ITask.cs",
+              "DocumentMoniker": "C:\\C#\\Application2\\Application2\\ITask.cs",
+              "RelativeDocumentMoniker": "Application2\\ITask.cs",
+              "ToolTip": "C:\\C#\\Application2\\Application2\\ITask.cs",
+              "RelativeToolTip": "Application2\\ITask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:57:16.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Box.cs",
+              "DocumentMoniker": "C:\\C#\\Application2\\Application2\\Box.cs",
+              "RelativeDocumentMoniker": "Application2\\Box.cs",
+              "ToolTip": "C:\\C#\\Application2\\Application2\\Box.cs",
+              "RelativeToolTip": "Application2\\Box.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwDMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:43:00.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#\\Application2\\Application2\\Program.cs",
+              "RelativeDocumentMoniker": "Application2\\Program.cs",
+              "ToolTip": "C:\\C#\\Application2\\Application2\\Program.cs",
+              "RelativeToolTip": "Application2\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAcwFsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:41:30Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskProcessor.cs",
+              "DocumentMoniker": "C:\\C#\\Application2\\Application2\\TaskProcessor.cs",
+              "RelativeDocumentMoniker": "Application2\\TaskProcessor.cs",
+              "ToolTip": "C:\\C#\\Application2\\Application2\\TaskProcessor.cs",
+              "RelativeToolTip": "Application2\\TaskProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:04:50.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportClass.cs",
+              "DocumentMoniker": "C:\\C#\\Application2\\Application2\\ReportClass.cs",
+              "RelativeDocumentMoniker": "Application2\\ReportClass.cs",
+              "ToolTip": "C:\\C#\\Application2\\Application2\\ReportClass.cs",
+              "RelativeToolTip": "Application2\\ReportClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:02:12.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\C#\\Application2\\Application2\\Repository.cs",
+              "RelativeDocumentMoniker": "Application2\\Repository.cs",
+              "ToolTip": "C:\\C#\\Application2\\Application2\\Repository.cs",
+              "RelativeToolTip": "Application2\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T15:12:19.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\C#\\Application2\\Application2\\Logger.cs",
+              "RelativeDocumentMoniker": "Application2\\Logger.cs",
+              "ToolTip": "C:\\C#\\Application2\\Application2\\Logger.cs",
+              "RelativeToolTip": "Application2\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T15:03:06.493Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
